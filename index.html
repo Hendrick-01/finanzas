@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finanzas sin Filtro | Toma el Control de tu Dinero</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <div class="noise-overlay"></div>
+    
+    <!-- Background Glow Elements -->
+    <div class="glow-box primary top-left"></div>
+    <div class="glow-box secondary bottom-right"></div>
+
+    <main class="container">
+        <!-- HERO SECTION -->
+        <section class="hero reveal">
+            <div class="hero-content">
+                <div class="hero-text-block">
+                    <h1 class="hero-title">
+                        Deja de improvisar con tu dinero. <span class="accent-text">Empieza a controlarlo HOY.</span>
+                    </h1>
+                    <p class="hero-subtitle">
+                        Aprende a mejorar tus finanzas, proteger a tu familia y crear inversiones simples sin complicarte.
+                    </p>
+                    
+                    <ul class="hero-bullets">
+                        <li>
+                            <i data-lucide="check-circle-2" class="icon-secondary"></i>
+                            <span>Dominar tu dinero sin estrés</span>
+                        </li>
+                        <li>
+                            <i data-lucide="check-circle-2" class="icon-secondary"></i>
+                            <span>Proteger a tu familia inteligentemente</span>
+                        </li>
+                        <li>
+                            <i data-lucide="check-circle-2" class="icon-secondary"></i>
+                            <span>Invertir sin complicaciones</span>
+                        </li>
+                    </ul>
+
+                    <!-- FORM CONTAINER -->
+                    <div class="form-outer-card">
+                        <div class="form-inner-card glass">
+                            <form id="squeeze-form" class="squeeze-form">
+                                <div class="input-group">
+                                    <input type="text" id="name" name="name" placeholder="Tu Nombre" required>
+                                    <input type="email" id="email" name="email" placeholder="Tu Correo Electrónico" required>
+                                    
+                                    <div class="phone-container">
+                                        <select id="country-code" name="country-code">
+                                            <option value="+57">🇨🇴 +57</option>
+                                            <option value="+1">🇺🇸 +1</option>
+                                            <option value="+34">🇪🇸 +34</option>
+                                            <option value="+52">🇲🇽 +52</option>
+                                            <option value="+54">🇦🇷 +54</option>
+                                            <option value="+56">🇨🇱 +56</option>
+                                            <option value="+51">🇵🇪 +51</option>
+                                        </select>
+                                        <input type="tel" id="phone" name="phone" placeholder="WhatsApp" required>
+                                    </div>
+                                </div>
+                                
+                                <button type="submit" class="cta-button pulse">
+                                    <span>QUIERO VER LA CLASE AHORA</span>
+                                    <i data-lucide="play" class="fill-icon"></i>
+                                </button>
+                                
+                                <div class="form-footer">
+                                    <span class="dot-pulse"></span>
+                                    <span>ACCESO INMEDIATO. 100% GRATIS.</span>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- HERO IMAGE -->
+                <div class="hero-image-block">
+                    <div class="image-wrapper">
+                        <div class="image-overlay-gradient"></div>
+                        <img src="Finanzas.jpeg" alt="Finanzas sin Filtro" class="hero-img floating-hover">
+                        <div class="floating-badge glass">
+                            <span class="dot-secondary pulse"></span>
+                            <span class="badge-text">PORTFOLIO +32%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- QUÉ VAS A APRENDER -->
+        <section class="learn-section reveal">
+            <h2 class="section-title">¿Qué vas a <span class="accent-text">aprender?</span></h2>
+            <div class="grid-3">
+                <div class="card learn-card glass">
+                    <div class="card-icon-wrapper primary-bg">
+                        <i data-lucide="check-circle"></i>
+                    </div>
+                    <h3>Cómo organizar tus finanzas y detectar fugas de dinero rápidamente</h3>
+                    <p>Aprende el método exacto para rastrear cada centavo y eliminar esos gastos 'fantasma' que están drenando tu cuenta bancaria sin que lo notes.</p>
+                </div>
+                <div class="card learn-card glass">
+                    <div class="card-icon-wrapper primary-bg">
+                        <i data-lucide="shield-check"></i>
+                    </div>
+                    <h3>Cuánto y qué tipo de seguro necesitas realmente (sin sobrepagar)</h3>
+                    <p>Descubre la fórmula para calcular tu protección ideal. Duerme tranquilo sabiendo que tienes lo justo, sin regalar dinero a las compañías de seguros.</p>
+                </div>
+                <div class="card learn-card glass">
+                    <div class="card-icon-wrapper primary-bg">
+                        <i data-lucide="trending-up"></i>
+                    </div>
+                    <h3>Cómo identificar y evitar seguros mal estructurados antes de contratarlos</h3>
+                    <p>Identifica las trampas en la letra pequeña. Aprende a diferenciar un seguro sólido de uno diseñado solo para beneficiar al banco, antes de firmar.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- DOLORES (PAINS) -->
+        <section class="pain-section reveal">
+            <h2 class="section-title">Lo que te está frenando <span class="highlight-underline accent-border">ahora mismo</span></h2>
+            <div class="grid-3">
+                <div class="card pain-card dark-glass accent-glow">
+                    <div class="card-icon-wrapper dark-bg accent-border">
+                        <i data-lucide="frown" class="icon-accent"></i>
+                    </div>
+                    <h3>No sabes en qué se va tu dinero</h3>
+                    <p>Llegas a fin de mes preguntándote de dónde salió tanto gasto invisible.</p>
+                </div>
+                <div class="card pain-card dark-glass accent-glow">
+                    <div class="card-icon-wrapper dark-bg accent-border">
+                        <i data-lucide="shield-alert" class="icon-accent"></i>
+                    </div>
+                    <h3>Te preocupa el futuro de tu familia</h3>
+                    <p>Sientes que no tienes un respaldo sólido o un plan si las cosas salen mal.</p>
+                </div>
+                <div class="card pain-card dark-glass accent-glow">
+                    <div class="card-icon-wrapper dark-bg accent-border">
+                        <i data-lucide="alert-octagon" class="icon-accent"></i>
+                    </div>
+                    <h3>Invertir te parece complicado o riesgoso</h3>
+                    <p>Ves a otros multiplicar su capital, pero tienes miedo a perder el tuyo probando cosas raras.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- DESEOS (LA NUEVA REALIDAD) -->
+        <section class="benefits-section reveal">
+            <div class="text-center">
+                <h2 class="section-title">La nueva <span class="secondary-text">realidad</span> que construirás</h2>
+                <p class="section-subtitle accent-text">Esto es lo que pasa cuando tomas el control</p>
+            </div>
+            <div class="grid-3">
+                <div class="card benefit-card glass secondary-glow">
+                    <div class="card-icon-wrapper secondary-bg">
+                        <i data-lucide="search" class="icon-secondary"></i>
+                    </div>
+                    <h3>Dominar tu dinero sin estrés</h3>
+                    <p>Aprende un sistema claro para saber exactamente en qué se va tu dinero y cómo controlarlo.</p>
+                </div>
+                <div class="card benefit-card glass secondary-glow">
+                    <div class="card-icon-wrapper secondary-bg">
+                        <i data-lucide="shield-check" class="icon-secondary"></i>
+                    </div>
+                    <h3>Proteger a tu familia inteligentemente</h3>
+                    <p>Descubre cómo blindar tu futuro con estrategias reales, no teorías.</p>
+                </div>
+                <div class="card benefit-card glass secondary-glow">
+                    <div class="card-icon-wrapper secondary-bg">
+                        <i data-lucide="trending-up" class="icon-secondary"></i>
+                    </div>
+                    <h3>Invertir sin complicaciones</h3>
+                    <p>Entiende cómo hacer crecer tu dinero con métodos simples y rentables.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- TESTIMONIOS (CAROUSEL) -->
+        <section class="testimonials-section reveal">
+            <h2 class="section-title text-center">Lo que dicen los que ya <span class="accent-text">tomaron el control</span></h2>
+            <div class="marquee-container">
+                <div class="marquee-content" id="testimonial-marquee">
+                    <div class="card testimonial-card oval glass">
+                        <div class="stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></div>
+                        <p class="testimonial-text">"Ahora entiendo cómo manejar mi dinero sin miedo."</p>
+                        <div class="author">
+                            <img src="https://i.pravatar.cc/150?u=maria" alt="Maria" class="avatar">
+                            <div class="author-info">
+                                <span class="name">María G.</span>
+                                <span class="role">Usuario Verificado</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card testimonial-card oval glass">
+                        <div class="stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></div>
+                        <p class="testimonial-text">"Protegí a mi familia y empecé a invertir fácil."</p>
+                        <div class="author">
+                            <img src="https://i.pravatar.cc/150?u=carlos" alt="Carlos" class="avatar">
+                            <div class="author-info">
+                                <span class="name">Carlos R.</span>
+                                <span class="role">Usuario Verificado</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card testimonial-card oval glass">
+                        <div class="stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></div>
+                        <p class="testimonial-text">"Todo explicado claro, sin humo."</p>
+                        <div class="author">
+                            <img src="https://i.pravatar.cc/150?u=laura" alt="Laura" class="avatar">
+                            <div class="author-info">
+                                <span class="name">Laura M.</span>
+                                <span class="role">Usuario Verificado</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Cloned items will be handled by CSS/JS for smooth loop -->
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA FINAL -->
+        <section class="cta-final-section reveal">
+            <div class="cta-card">
+                <h2 class="cta-title">Tu cambio financiero <span class="accent-text">empieza hoy</span></h2>
+                <button class="cta-button primary-gradient large mt-8 pulse" onclick="scrollToTop()">
+                    QUIERO VER LA CLASE GRATIS
+                </button>
+                <div class="cta-footer">
+                    <span class="dot-accent pulse-ping"></span>
+                    <span>Acceso inmediato • Cupos limitados</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+    <script>
+        // Initialize icons
+        lucide.createIcons();
+    </script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clase Gratuita | Finanzas sin Filtro</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+    </style>
+</head>
+<body>
+    <div class="noise-overlay"></div>
+    <div class="glow-box primary top-left"></div>
+    
+
+    <main class="vsl-container">
+        <h1 class="section-title">Descubre cómo <span class="accent-text">transformar</span> tus finanzas desde hoy</h1>
+        
+        <div class="vsl-video-wrapper">
+            <!-- Embed YouTube (dQw4w9WgXcQ is RickRoll, but user can replace it) -->
+            <!-- The iframe has no overlay as per request -->
+            <iframe 
+                src="https://www.youtube.com/embed/dQw4w9WgXcQ?autoplay=1&mute=1" 
+                frameborder="0" 
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                allowfullscreen>
+            </iframe>
+        </div>
+
+        <!-- DELAYED BUTTON -->
+        <div id="vsl-cta" class="cta-btn-wrapper">
+            <button class="cta-button large pulse" onclick="window.open('https://calendly.com', '_blank')">
+                AGENDAR LLAMADA
+            </button>
+            <p class="vsl-subtitle">Aplica lo aprendido con ayuda personalizada</p>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
